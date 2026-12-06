@@ -1,0 +1,249 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Recipe Website</title>
+  <link rel="stylesheet" href="mystyle.css">
+</head>
+
+<body>
+
+  <!-- PRIMER NAVBAR -->
+
+  <header>
+    <nav>
+      <ul class="ul1">
+
+        <li class="logo">
+          <img src="i/logo.png" alt="Logo">
+        </li>
+
+        <li>
+          <a href="#latest" class="active">Latest recipes</a>
+        </li>
+
+        <li>
+          <a href="#mostpopular">Most popular recipes</a>
+        </li>
+
+        <li>
+          <a href="#categories">Categories</a>
+        </li>
+
+      </ul>
+    </nav>
+  </header>
+
+
+  <main>
+
+    <!-- IMAGE -->
+
+    <section class="imagen">
+
+      <div class="fixed">
+
+        <p class="hola">Healthy</p>
+
+        <h1 class="fontbigsize">10 Minute Magic</h1>
+
+        <p class="fontmedium">Orange Sauce</p>
+
+        <a href="#seerecipe" class="boton">see recipe</a>
+
+      </div>
+
+    </section>
+
+
+    <!-- SEGUNDO NAVBAR  -->
+
+    <nav id="categories">
+
+      <ul class="ul2">
+
+        <li class="ulli2"><b>View by category:</b></li>
+
+        <li>
+          <a href="#appetizers" class="active2">Appetizers</a>
+        </li>
+
+        <li>
+          <a href="#beverages">Beverages</a>
+        </li>
+
+        <li>
+          <a href="#desserts">Desserts</a>
+        </li>
+
+        <li>
+          <a href="#healthy">Healthy</a>
+        </li>
+
+      </ul>
+
+    </nav>
+
+
+    <!-- LATEST RECIPES -->
+
+    <section class="latest" id="latest">
+
+      <h2>Latest recipes</h2>
+
+      <div class="recipes-container">
+
+
+        <!-- RECIPE 1 -->
+
+        <article class="recipe">
+
+          <img src="https://www.allrecipes.com/thmb/d0Sl1U1JjjdAKAgQuaQnW_i3tlA=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/ALR-12101-grandmas-butterscotch-pie-VAT-2x1-c0e62d6edf1144a4826ccfc62424c80f.jpg" alt="Butterscotch pie">
+
+          <h3><b>Grantma's Butterscotch PIE</b></h3>
+
+          <p class="category">Healthy</p>
+
+          <p class="description">
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+            Suspendisse feugiat viverra diam, ac tempus est faucibus in.
+            Sed cursus ante vel fermentum malesuada.
+          </p>
+
+          <a href="#" class="boton">see recipe</a>
+
+        </article>
+
+
+        <!-- RECIPE 2 -->
+
+        <article class="recipe">
+
+          <img src="https://iamafoodblog.b-cdn.net/wp-content/uploads/2023/07/orange-sauce-2292.jpg" alt="Orange sauce">
+
+          <h3><b>10 Minute Magic Orange Sauce</b></h3>
+
+          <p class="category">Healthy</p>
+
+          <p class="description">
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+            Suspendisse feugiat viverra diam, ac tempus est faucibus in.
+            Sed cursus ante vel fermentum malesuada.
+          </p>
+
+          <a href="#seerecipe" class="boton">see recipe</a>
+
+        </article>
+
+
+      </div>
+
+    </section>
+
+    <div class="divborde">
+
+      <section class="sectionemail">
+
+        <p class="titulo">Never miss a recipe</p>
+
+        <p class="subtitulo">Join thousands of Company subscribers and get our best recipes delivered each week!</p>
+
+      </section>
+
+      <section class="section-form">
+
+        <form class="form-email">
+
+          <input type="email" placeholder="your email" required>
+
+          <button type="submit">send</button>
+
+        </form>
+
+      </section>
+
+    </div>
+
+
+    <!-- MOST POPULAR RECIPES -->
+
+    <section class="popular-recipes" id="mostpopular">
+
+      <h2>Most popular recipes</h2>
+
+      <div class="recipes1-container">
+
+
+        <!-- RECIPE 1 -->
+
+        <article class="recipe1">
+
+          <img src="https://www.allrecipes.com/thmb/d0Sl1U1JjjdAKAgQuaQnW_i3tlA=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/ALR-12101-grandmas-butterscotch-pie-VAT-2x1-c0e62d6edf1144a4826ccfc62424c80f.jpg" alt="Butterscotch pie">
+
+          <div class="texto">
+    <p class="category">Healthy</p>
+    <h3><b>Grantma's Butterscotch PIE</b></h3>
+</div>
+
+        </article>
+
+
+        <!-- RECIPE 2 -->
+
+        <article class="recipe1">
+
+          <img src="https://iamafoodblog.b-cdn.net/wp-content/uploads/2023/07/orange-sauce-2292.jpg" alt="Orange sauce">
+
+          <div class="texto">
+    <p class="category">Healthy</p>
+    <h3><b>10 Minute Magic Orange Sauce</b></h3>
+</div>
+
+        </article>
+
+        <!-- RECIPE 3 -->
+
+        <article class="recipe1">
+
+          <img src="https://imgs.search.brave.com/I5QH5Aht8P0WUaP9ig6a0STTnudszYcXHOKXdOfdG5w/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93d3cu/dGFzdGVvZmhvbWUu/Y29tL3dwLWNvbnRl/bnQvdXBsb2Fkcy8y/MDI2LzAyL0F2b2Nh/ZG8tVG9hc3RfVE9I/RDI1XzE4ODUyNl9T/YXJhaFRyYW1vbnRl/XzcuanBnP2ZpdD03/MDAsMTAyNA">
+
+          <div class="texto">
+    <p class="category">Bread / Sweet</p>
+    <h3><b>Perfect Avocado Toas For Breackfast</b></h3>
+</div>
+
+        </article>
+
+        <!-- RECIPE 4 -->
+
+        <article class="recipe1">
+
+          <img src="https://imgs.search.brave.com/5bIZGkLaV2ztYUzU7Hkczyq5hR8U9pfG1pd6XLv5NrM/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93d3cu/dmlydHVhLm9yZy8t/L21lZGlhL1Byb2pl/Y3QvVmlydHVhLVRl/bmFudC9WaXJ0dWEv/SW1hZ2VzL0FydGlj/bGVzL1N0b2NrL3Jl/Y2lwZS1mb3ItZ3V0/LWhlYWx0aC1iZXJy/eS15b2d1cnQtcGFy/ZmFpdC5qcGc_aD05/MDAmaWFyPTAmdz0x/NjAwJmhhc2g9NEY2/MTgyMURGMjJFNTFG/QUI5QTNBMEQwMEJC/N0ZGREQ">
+
+          <div class="texto1">
+    <p class="category">Healthy</p>
+    <h3><b>Summer Berry Parfaid</b></h3>
+</div>
+
+        </article>
+
+    </section>
+
+
+  </main>
+
+
+  <!-- FOOTER -->
+
+  <footer>
+
+    <p>© 2026 My Recipe Website</p>
+
+  </footer>
+
+
+</body>
+</html>

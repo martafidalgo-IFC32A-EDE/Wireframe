@@ -1,0 +1,471 @@
+/* GENERAL */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+  font-family: "Noto Sans", sans-serif;
+}
+
+
+/* FIRST NAVBAR */
+
+ul.ul1 {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  height: 60px;
+  padding: 0 35px;
+  margin: 0;
+  background-color: hsl(24 100% 93.5%);
+}
+
+ul.ul1 li.logo {
+  margin-right: 35px;
+}
+
+ul.ul1 img {
+  display: block;
+  width: 200px;
+  height: 35px;
+  object-fit: contain;
+}
+
+
+/* PRIMER NAVBAR LINKS */
+
+.ul1 li a {
+  display: block;
+  color: black;
+  text-decoration: none;
+  padding: 10px 12px;
+}
+
+.ul1 li a:hover:not(.active) {
+  color: hsl(24 27.4% 58.5%);
+  text-decoration: underline;
+  text-decoration-color: hsl(24 27.4% 58.5%);
+  text-decoration-thickness: 2px;
+  text-underline-offset: 7px;
+}
+
+.ul1 li a.active {
+  color: hsl(23 36.7% 76.5%);
+  text-decoration: underline;
+  text-decoration-color: hsl(23 36.7% 76.5%);
+  text-decoration-thickness: 2px;
+  text-underline-offset: 7px;
+  font-weight: bold;
+}
+
+
+/* IMAGEN PRINCIPAL */
+
+.imagen {
+  height: 600px;
+
+  background-image: url("https://iamafoodblog.b-cdn.net/wp-content/uploads/2023/07/orange-sauce-2292.jpg");
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  display: flex;
+  align-items: center;
+
+  padding: 40px 17.5%;
+}
+
+
+/* TEXTO ENCIMA IMAGEN */
+
+.fixed {
+  color: black;
+  max-width: 600px;
+}
+
+.hola {
+  font-size: 16px;
+  font-weight: bold;
+  margin-bottom: 25px;
+}
+
+.fontbigsize {
+  font-size: 58px;
+  font-weight: bold;
+  line-height: 1.1;
+  margin: 0;
+}
+
+.fontmedium {
+  font-size: 54px;
+  color: black;
+  line-height: 1.2;
+  margin: 0 0 35px 0;
+}
+
+
+/* BOTON */
+
+a.boton {
+  border: 2px solid black;
+  border-radius: 30px;
+
+  color: black;
+  text-decoration: none;
+
+  font-size: 16px;
+  padding: 9px 22px;
+  font-weight: bold;
+
+  transition: background-color 0.4s ease,
+              color 0.4s ease;
+
+}
+
+a.boton:hover {
+  background-color: black;
+  color: white;
+}
+
+
+/* SECOND NAVBAR */
+
+ul.ul2 {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 40px;
+  height: 65px;
+  padding: 0 28px;
+  margin: 0;
+  border-bottom: 1px solid black;
+}
+
+
+/* SECOND NAVBAR LINKS */
+
+.ul2 li a {
+  font-size: 15px;
+  font-weight: bold;
+
+  color: black;
+  text-decoration: none;
+
+  padding: 10px 12px;
+
+  transition: color 0.4s ease;
+  font-size: 15px;
+}
+
+
+/* SECOND NAVBAR ACTIVE */
+
+.ul2 li a.active2 {
+  color: black;
+
+  text-decoration: underline;
+  text-decoration-color: black;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 7px;
+}
+
+
+/* SECOND NAVBAR HOVER */
+
+.ul2 li a:hover:not(.active2) {
+  color: black;
+  text-decoration: underline;
+  text-decoration-color: black;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 7px;
+}
+
+
+/* CATEGORY LABEL */
+
+.ul2 li.ulli2 {
+  color: rgb(160,160,160);
+  font-size: 15px;
+}
+
+
+/* LATEST RECIPES SECTION */
+
+.latest {
+  max-width: 1250px;
+  margin: 50px auto;
+  padding: 35px 20px;
+}
+
+
+/* SECTION TITLE */
+
+.latest h2 {
+  font-size: 38px;
+  font-weight: normal;
+  margin: 0 0 25px 0;
+}
+
+
+/* RECIPES GRID */
+
+.recipes-container {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 30px;
+}
+
+
+/* INDIVIDUAL RECIPE */
+
+.recipe img {
+  width: 100%;
+  height: 265px;
+  object-fit: cover;
+  display: block;
+}
+
+
+/* RECIPE TITLE */
+
+.recipe h3 {
+  font-size: 25px;
+  font-weight: normal;
+  margin: 12px 0 5px 0;
+}
+
+
+/* RECIPE CATEGORY */
+
+.recipe .category {
+  font-size: 14px;
+  font-weight: bold;
+  margin: 5px 0 10px 0;
+}
+
+
+/* RECIPE DESCRIPTION */
+
+.recipe .description {
+  font-size: 13px;
+  line-height: 1.3;
+  margin-bottom: 15px;
+}
+
+
+/* RECIPE BUTTON */
+
+.recipe .boton {
+  border: 2px solid #d49b7e;
+  color: #d49b7e;
+  font-size: 13px;
+  padding: 8px 22px;
+  border-radius: 25px;
+}
+
+.recipe .boton:hover {
+  background-color: #d49b7e;
+  color: white;
+}
+
+
+/* MOST POPULAR SECTION */
+
+.popular-recipes {
+  max-width: 1250px;
+  margin: 0 auto;
+  padding: 35px 20px;
+}
+
+.popular-recipes h2 {
+  font-size: 38px;
+  font-weight: normal;
+}
+
+
+/* RECIPES GRID */
+
+.recipes1-container {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 30px;
+}
+
+
+/* INDIVIDUAL RECIPE */
+
+.recipe1 {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+}
+
+.recipe1 img {
+  width: 100%;
+  height: 400px;
+  object-fit: cover;
+  display: block;
+}
+
+
+/* DARK GRADIENT */
+
+.recipe1::before {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 60%;
+  background: linear-gradient(
+    to top,
+    rgba(0,0,0,0.8),
+    transparent
+  );
+  z-index: 1;
+}
+
+
+/* RECIPE TEXT */
+
+.recipe1 .texto,
+.recipe1 .texto1 {
+  position: absolute;
+  bottom: 20px;
+  left: 20px;
+  right: 20px;
+  color: white;
+  z-index: 2;
+}
+
+
+/* RECIPE TITLE */
+
+.recipe1 h3 {
+  font-size: 25px;
+  font-weight: normal;
+  margin: 12px 0 5px 0;
+}
+
+
+/* RECIPE CATEGORY */
+
+.recipe1 .category {
+  font-size: 14px;
+  margin: 0;
+}
+
+
+/* RECIPE DESCRIPTION */
+
+.recipe .description {
+  font-size: 13px;
+  line-height: 1.3;
+  margin-bottom: 15px;
+}
+
+
+/* RECIPE BUTTON */
+
+.recipe .boton {
+  border: 2px solid #d49b7e;
+  color: #d49b7e;
+  font-size: 13px;
+  padding: 8px 22px;
+  border-radius: 25px;
+}
+
+.recipe .boton:hover {
+  background-color: #d49b7e;
+  color: white;
+}
+
+
+/* DIV PARA EMAIL */
+
+.divborde {
+  border-radius: 40px;
+  background: #C59487;
+  width: 1250px;
+  max-width: 90%;
+  height: 250px; 
+  margin: 50px auto;
+  display: flex;
+  align-items: center; /* Centra el bloque de texto verticalmente */
+  padding: 0 100px; /* Espacio interior a izquierda y derecha */
+  box-sizing: border-box;
+}
+
+
+/* SECTION EMAIL */
+
+.sectionemail {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+.sectionemail .titulo {
+  font-size: 30px;
+  line-height: 1.1;
+  margin: 0 0 10px 0; /* Solo separa un poco hacia abajo */
+}
+
+.sectionemail .subtitulo {
+  font-size: 16px;
+  line-height: 1.4;
+  max-width: 500px;
+}
+
+/* SECTION FORM INPUT EMAIL */
+
+.form-email {
+  display: flex;
+  align-items: center;
+  border: 1px solid rgba(255, 255, 255, 0.45);
+  border-radius: 50px;
+  padding: 0;
+  width: 420px;
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
+.form-email input {
+  flex: 1;
+  background: transparent;
+  border: none;
+  outline: none;
+  padding: 12px 20px;
+  font-size: 15px;
+  color: #2b1d19;
+}
+
+.form-email input::placeholder {
+  color: #2b1d19;
+  opacity: 0.85;
+}
+
+.form-email button {
+  background: #FCEADE;
+  color: #2b1d19;
+  border: none;
+  border-radius: 50px;
+  padding: 12px 45px;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+/* FOOTER */
+
+footer {
+  text-align: center;
+  padding: 25px;
+  color: rgb(140,140,140);
+}
